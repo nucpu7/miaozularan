@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>苗乡蜡染 | 非遗文创好物</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "宋体","微软雅黑",sans-serif;
+            background: #f5f1eb;
+            color: #333;
+        }
+
+        /* 导航栏 古风简约 */
+        nav {
+            width: 100%;
+            background: #233b45;
+            padding: 18px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        nav a {
+            color: #e8e2d5;
+            text-decoration: none;
+            font-size: 17px;
+            margin: 0 20px;
+            letter-spacing: 2px;
+        }
+        nav a:hover {
+            color: #c9a87c;
+        }
+
+        /* 头部大图banner */
+        .banner {
+            width: 100%;
+            height: 60vh;
+            background: url(https://img0.baidu.com/it/u=1232589623,3829156239&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=500) no-repeat center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .banner-text {
+            background: rgba(0,0,0,0.45);
+            padding: 25px 50px;
+            text-align: center;
+        }
+        .banner-text h1 {
+            color: #fff;
+            font-size: 36px;
+            letter-spacing: 6px;
+        }
+        .banner-text p {
+            color: #eee;
+            margin-top: 10px;
+            letter-spacing: 2px;
+        }
+
+        /* 分区标题 */
+        .title {
+            text-align: center;
+            margin: 60px 0 30px;
+            font-size: 28px;
+            color: #233b45;
+            letter-spacing: 4px;
+        }
+        .line {
+            width: 100px;
+            height: 2px;
+            background: #c9a87c;
+            margin: 10px auto 40px;
+        }
+
+        /* 商品容器 多图瀑布流式 */
+        .goods-wrap {
+            width: 90%;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-bottom: 70px;
+        }
+        .item {
+            background: #fff;
+            overflow: hidden;
+            box-shadow: 0 3px 12px #ddd;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .item:hover {
+            transform: translateY(-8px);
+        }
+        .item img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+        .item-info {
+            padding: 15px;
+        }
+        .item-name {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        .item-price {
+            color: #b83b3b;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* 中间风景大图分隔 */
+        .mid-img {
+            width: 90%;
+            height: 350px;
+            margin: 50px auto;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .mid-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* 底部 */
+        footer {
+            background: #233b45;
+            color: #ccc;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+
+        /* 移动端适配 */
+        @media (max-width:768px) {
+            .goods-wrap {
+                grid-template-columns: repeat(2,1fr);
+            }
+            nav a {
+                margin: 0 8px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav>
+    <a href="#home">首页</a>
+    <a href="#cloth">蜡染服饰</a>
+    <a href="#homegoods">家居蜡染</a>
+    <a href="#culture">文创周边</a>
+    <a href="#about">苗绣文化</a>
+</nav>
+
+<!-- 首页大图 -->
+<section class="banner" id="home">
+    <div class="banner-text">
+        <h1>苗乡古法蜡染</h1>
+        <p>千年非遗 · 手工匠心 · 天然靛蓝</p>
+    </div>
+</section>
+
+<!-- 蜡染服饰区 -->
+<h2 class="title" id="cloth">蜡染服饰配饰</h2>
+<div class="line"></div>
+<div class="goods-wrap">
+    <div class="item" onclick="window.open('https://uland.taobao.com/sem/tbsearch?clk1=981691c762b251bd6a6c156c2bfa4124&keyword=%E8%8B%97%E6%97%8F%E8%9C%A1%E6%9F%93%E8%BF%9E%E8%A1%A3%E8%A3%99&localImgKey=&msclkid=c9a3ea22540915d46e448027c3e33489&page=1&q=%E8%8B%97%E6%97%8F%E8%9C%A1%E6%9F%93%E8%BF%9E%E8%A1%A3%E8%A3%99&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=981691c762b251bd6a6c156c2bfa4124','_blank')">
+        <img src="裙子.jpg">
+        <div class="item-info">
+            <div class="item-name">苗族传统蜡染连衣裙</div>
+            <div class="item-price">¥153起</div>
+        </div>
+    </div>
+    <div class="item" onclick="window.open('https://uland.taobao.com/sem/tbsearch?bc_fl_src=tbsite_T9W2LtnM&channelSrp=bingSomama&clk1=18a026f1476c514338e70ab4b3705bd8&commend=all&ie=utf8&initiative_id=tbindexz_20170306&keyword=%E5%A4%B4%E5%B7%BE%E8%9C%A1%E6%9F%93&localImgKey=&msclkid=60a090b66e01190ec846fab3cd809a8e&page=1&preLoadOrigin=https%3A%2F%2Fwww.taobao.com&q=%E5%A4%B4%E5%B7%BE%E8%9C%A1%E6%9F%93&refpid=mm_2898300158_3078300397_115665800437&search_type=item&sourceId=tb.index&spm=tbpc.pc_sem_alimama%2Fa.search_paste.0&ssid=s5-e&tab=all')">
+        <img src="头巾.jpg"蜡染头巾>
+        <div class="item-info">
+            <div class="item-name">民族风蜡染包头头巾</div>
+            <div class="item-price">¥3起</div>
+        </div>
+    </div>
+    <div class="item" onclick="window.open('https://uland.taobao.com/sem/tbsearch?clk1=981691c762b251bd6a6c156c2bfa4124&keyword=%E8%8B%97%E6%97%8F%E8%9C%A1%E6%9F%93%E5%8C%85%E5%8C%85&localImgKey=&msclkid=c9a3ea22540915d46e448027c3e33489&page=1&q=%E8%8B%97%E6%97%8F%E8%9C%A1%E6%9F%93%E5%8C%85%E5%8C%85&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=981691c762b251bd6a6c156c2bfa4124')">
+        <img src="包.jpg" alt="蜡染包包">
+        <div class="item-info">
+            <div class="item-name">手工蜡染包包</div>
+            <div class="item-price">¥15起</div>
+        </div>
+    </div>
+    <div class="item" onclick="window.open('https://uland.taobao.com/sem/tbsearch?clk1=db86c34964ff489d39640caf65a0cdb2&keyword=%E8%9C%A1%E6%9F%93%E8%80%B3%E7%8E%AF&localImgKey=&msclkid=478ebc54cc141112f9f7d6517c737014&page=1&q=%E8%9C%A1%E6%9F%93%E8%80%B3%E7%8E%AF&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=db86c34964ff489d39640caf65a0cdb2')">
+        <img src="耳饰.jpg" alt="蜡染耳饰">
+        <div class="item-info">
+            <div class="item-name">复古蜡染耳饰</div>
+            <div class="item-price">¥17起</div>
+        </div>
+    </div>
+</div>
+
+<!-- 中间风景大图隔断 -->
+<div class="mid-img">
+    <img src="背景图片.jpg" alt="苗寨蜡染风光">
+</div>
+
+<!-- 家居蜡染区 -->
+<h2 class="title" id="homegoods">家居蜡染好物</h2>
+<div class="line"></div>
+<div class="goods-wrap">
+    <div class="item" onclick="window.open('https://uland.taobao.com/sem/tbsearch?clk1=db86c34964ff489d39640caf65a0cdb2&keyword=%E8%9C%A1%E6%9F%93%E6%A1%8C%E5%B8%83&localImgKey=&msclkid=478ebc54cc141112f9f7d6517c737014&page=1&q=%E8%9C%A1%E6%9F%93%E6%A1%8C%E5%B8%83&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=db86c34964ff489d39640caf65a0cdb2')">
+        <img src="桌布.jpg" alt="蜡染桌布">
+        <div class="item-info">
+            <div class="item-name">苗族蜡染圆桌布</div>
+            <div class="item-price">¥18起</div>
+        </div>
+    </div>
+    <div class="item" onclick="window.open('https://detail.tmall.com','_blank')">
+        <img src="挂画.jpg" alt="蜡染挂画">
+        <div class="item-info">
+            <div class="item-name">非遗蜡染装饰挂画</div>
+            <div class="item-price">¥14.8起</div>
+        </div>
+    </div>
+    <div class="item" onclick="window.open('https://uland.taobao.com/sem/tbsearch?clk1=db86c34964ff489d39640caf65a0cdb2&keyword=%E8%9C%A1%E6%9F%93%E7%8E%A9%E5%81%B6&localImgKey=&msclkid=478ebc54cc141112f9f7d6517c737014&page=1&q=%E8%9C%A1%E6%9F%93%E7%8E%A9%E5%81%B6&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=db86c34964ff489d39640caf65a0cdb2')">
+        <img src="玩偶.jpg" alt="蜡染玩偶">
+        <div class="item-info">
+            <div class="item-name">民族蜡染玩偶</div>
+            <div class="item-price">¥12.5起</div>
+        </div>
+    </div>
+    <div class="item" onclick="window.open('hhttps://uland.taobao.com/sem/tbsearch?clk1=db86c34964ff489d39640caf65a0cdb2&keyword=%E8%9C%A1%E6%9F%93%E6%8A%B1%E6%9E%95&localImgKey=&msclkid=478ebc54cc141112f9f7d6517c737014&page=1&q=%E8%9C%A1%E6%9F%93%E6%8A%B1%E6%9E%95&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=db86c34964ff489d39640caf65a0cdb2')">
+        <img src="抱枕.jpg" alt="蜡染抱枕">
+        <div class="item-info">
+            <div class="item-name">古风蜡染抱枕</div>
+            <div class="item-price">¥5.98起</div>
+        </div>
+    </div>
+</div>
+
+<!-- 文创周边区 -->
+<h2 class="title" id="culture">蜡染文创周边</h2>
+<div class="line"></div>
+<div class="goods-wrap">
+    <div class="item" onclick="window.open('https://uland.taobao.com/sem/tbsearch?clk1=db86c34964ff489d39640caf65a0cdb2&keyword=%E8%9C%A1%E6%9F%93%E4%BC%9E&localImgKey=&msclkid=478ebc54cc141112f9f7d6517c737014&page=1&q=%E8%9C%A1%E6%9F%93%E4%BC%9E&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=db86c34964ff489d39640caf65a0cdb2')">
+        <img src="伞.jpg" alt="蜡染纹样伞">
+        <div class="item-info">
+            <div class="item-name">蜡染纹样伞</div>
+            <div class="item-price">¥12.5起</div>
+        </div>
+    </div>
+    <div class="item" onclick="window.open('https://uland.taobao.com/sem/tbsearch?clk1=db86c34964ff489d39640caf65a0cdb2&keyword=%E8%9C%A1%E6%9F%93%E6%8C%82%E4%BB%B6&localImgKey=&msclkid=478ebc54cc141112f9f7d6517c737014&page=1&q=%E8%9C%A1%E6%9F%93%E6%8C%82%E4%BB%B6&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=db86c34964ff489d39640caf65a0cdb2')">
+        <img src="挂件.jpg" alt="蜡染挂件">
+        <div class="item-info">
+            <div class="item-name">简约蜡染挂件</div>
+            <div class="item-price">¥18.6起</div>
+        </div>
+    </div>
+    <div class="item" onclick="window.open(https://uland.taobao.com/sem/tbsearch?clk1=db86c34964ff489d39640caf65a0cdb2&keyword=%E8%9C%A1%E6%9F%93%E6%96%87%E5%85%B7%E8%A2%8B&localImgKey=&msclkid=478ebc54cc141112f9f7d6517c737014&page=1&q=%E8%9C%A1%E6%9F%93%E6%96%87%E5%85%B7%E8%A2%8B&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=db86c34964ff489d39640caf65a0cdb2')">
+        <img src="文具袋.jpg" alt="蜡染文具袋">
+        <div class="item-info">
+            <div class="item-name">文艺蜡染文具袋</div>
+            <div class="item-price">¥15.9起</div>
+        </div>
+    </div>
+    <div class="item" onclick="window.open('https://uland.taobao.com/sem/tbsearch?clk1=db86c34964ff489d39640caf65a0cdb2&keyword=%E8%9C%A1%E6%9F%93%E7%AC%94%E8%AE%B0%E6%9C%AC&localImgKey=&msclkid=478ebc54cc141112f9f7d6517c737014&page=1&q=%E8%9C%A1%E6%9F%93%E7%AC%94%E8%AE%B0%E6%9C%AC&refpid=mm_2898300158_3078300397_115665800437&tab=all&upsId=db86c34964ff489d39640caf65a0cdb2')">
+        <img src="笔记本.jpg" alt="蜡染笔记本套盒">
+        <div class="item-info">
+            <div class="item-name">民族蜡染笔记本套盒</div>
+            <div class="item-price">¥45起</div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    苗乡古法蜡染文创商城 © 2026 非遗传承 | 所有商品点击可查看详情
+</footer>
+
+</body>
+</html>
